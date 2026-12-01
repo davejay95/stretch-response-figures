@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "Stretch-response calcium imaging figures"
+abstract: >-
+  Python script that segments active neurons, detects calcium transients and
+  identifies the stretch-activated neuron in Nikon ND2 recordings taken at
+  baseline, during held stretch and after release, registers the three
+  recordings, and produces figures and a data workbook.
+authors:
+  - family-names: Dave
+    given-names: Jay R.
+    affiliation: "Department of Neurosurgery, University of Pennsylvania"
+version: 2.1.0
+date-released: 2026-12-01
+license: MIT
+keywords:
+  - calcium imaging
+  - mechanotransduction
+  - proprioception
+  - sensory neurons
+  - image registration
+  - ND2

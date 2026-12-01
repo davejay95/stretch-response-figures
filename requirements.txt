@@ -1,0 +1,8 @@
+numpy>=1.22
+scipy>=1.8
+scikit-image>=0.19
+nd2>=0.8
+matplotlib>=3.5
+# optional: progress bars and Excel export (the script runs without them)
+tqdm>=4.60
+openpyxl>=3.0
