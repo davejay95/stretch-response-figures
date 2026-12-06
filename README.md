@@ -7,7 +7,7 @@
 - picks the neuron that responds most to stretch;
 - follows that neuron's site across all three recordings, even if the field was rotated or shifted between them.
 
-It was developed for proprioceptive sensory neuron (pSN) cultures on the PRISM (Proprioceptive Integrated Smart Myobots) platform in the Cullen Laboratory, Department of Neurosurgery, University of Pennsylvania. It works for any single-channel calcium-imaging time series recorded under these three conditions.
+It was developed for proprioceptive sensory neuron (pSN) cultures on the PRISM (Proprioceptive Integrated Smart Myobots) platform in the Das Laboratory, Department of Neurosurgery, University of Pennsylvania. It works for any single-channel calcium-imaging time series recorded under these three conditions.
 
 ## Outputs
 
